@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import type { Lang } from '@/lib/marketing/lang'
-import { HERO_ROTATION, TAGLINE } from '@/lib/marketing/content/tagline'
+import { HERO_ROTATION } from '@/lib/marketing/content/tagline'
 import { useReducedMotion } from '@/lib/marketing/useReducedMotion'
 import styles from './RotatingHeadline.module.css'
 
@@ -13,9 +13,9 @@ interface RotatingHeadlineProps {
 }
 
 /**
- * One headline line whose last word cycles through the outcomes. Every word
+ * One headline line whose last words cycle through the channels. Every phrase
  * sits in the same grid cell, so the line keeps the width of the longest one
- * and never jumps. Reduced motion gets the static three-part line.
+ * and never jumps. Reduced motion gets the whole line, static.
  */
 export function RotatingHeadline({ lang }: RotatingHeadlineProps) {
   const { prefix, words, spoken } = HERO_ROTATION[lang]
@@ -28,7 +28,7 @@ export function RotatingHeadline({ lang }: RotatingHeadlineProps) {
     return () => window.clearInterval(timer)
   }, [isReduced, words.length])
 
-  if (isReduced) return <>{TAGLINE[lang]}</>
+  if (isReduced) return <>{spoken}</>
 
   const leaving = (active - 1 + words.length) % words.length
   return (

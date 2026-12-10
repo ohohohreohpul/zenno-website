@@ -8,9 +8,9 @@ import { pageMetadata } from '@/lib/marketing/seo'
 export const metadata = pageMetadata({
   lang: 'de',
   path: '/',
-  title: 'Buchungssoftware für mehr Buchungen, Gutscheine und Stammgäste | Zenno',
+  title: 'KI-Rezeption und Buchungssoftware für Spas und Salons | Zenno',
   description:
-    'Zenno füllt Ihren Kalender, verkauft Gutscheine online rund um die Uhr und holt Stammgäste zurück: mit einer KI-Rezeption für WhatsApp, E-Mail und Website, Erinnerungen und Treuepunkten. Für Spas, Massage- und Kosmetikstudios.',
+    'Zenno ist eine KI-Rezeption, die Gästen rund um die Uhr auf WhatsApp, per E-Mail und im Website-Chat antwortet und direkt in Ihren Kalender bucht. Online-Buchung, Gutscheine, Anzahlungen und No-Show-Gebühren inklusive. Kostenlos starten; 49 € im Monat mit 1.000 KI-Antworten.',
 })
 
 export default function HomePageDe() {
