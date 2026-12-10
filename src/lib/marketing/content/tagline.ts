@@ -20,21 +20,21 @@ export interface HeroRotation {
   spoken: string
 }
 
-/** The hero headline as one line whose last word cycles through the outcomes. */
+/** The hero headline: what Zenno is, with the last words cycling through the channels it answers on. */
 export const HERO_ROTATION: Record<Lang, HeroRotation> = {
   en: {
-    prefix: 'More',
-    words: ['bookings.', 'gift cards.', 'regulars.'],
-    spoken: 'More bookings, more gift cards, more regulars.',
+    prefix: 'Your AI receptionist books guests',
+    words: ['on WhatsApp.', 'by email.', 'in your web chat.'],
+    spoken: 'Your AI receptionist books guests on WhatsApp, by email and in your web chat.',
   },
   de: {
-    prefix: 'Mehr',
-    words: ['Buchungen.', 'Gutscheine.', 'Stammgäste.'],
-    spoken: 'Mehr Buchungen, mehr Gutscheine, mehr Stammgäste.',
+    prefix: 'Ihre KI-Rezeption bucht Gäste',
+    words: ['auf WhatsApp.', 'per E-Mail.', 'im Website-Chat.'],
+    spoken: 'Ihre KI-Rezeption bucht Gäste auf WhatsApp, per E-Mail und im Website-Chat.',
   },
   th: {
-    prefix: '',
-    words: ['คิวเต็มขึ้น', 'ขายบัตรของขวัญได้มากขึ้น', 'ลูกค้าประจำกลับมาบ่อยขึ้น'],
-    spoken: 'คิวเต็มขึ้น ขายบัตรของขวัญได้มากขึ้น ลูกค้าประจำกลับมาบ่อยขึ้น',
+    prefix: 'พนักงานต้อนรับ AI รับจองคิวให้ลูกค้า',
+    words: ['ทาง WhatsApp', 'ทางอีเมล', 'ในแชทบนเว็บไซต์'],
+    spoken: 'พนักงานต้อนรับ AI รับจองคิวให้ลูกค้า ทาง WhatsApp ทางอีเมล และในแชทบนเว็บไซต์',
   },
 }

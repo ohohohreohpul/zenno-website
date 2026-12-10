@@ -16,8 +16,8 @@ interface HeroCopy {
 
 const COPY: Record<Lang, HeroCopy> = {
   en: {
-    eyebrow: 'For spas, salons and studios',
-    sub: 'Zenno answers your guests on WhatsApp, email and your website while you work, sells gift cards online day and night, and brings regulars back with reminders, easy rebooking and loyalty points.',
+    eyebrow: 'AI receptionist and booking software for spas, salons and studios',
+    sub: 'Zenno answers every guest message 24/7, using only your prices and opening times, and books them into real free slots in your calendar. Online booking page, gift cards, deposits and no-show fees are built in. No extra front-desk staff, no second tool.',
     primary: 'Start free',
     secondary: 'See how it works',
     scenesLabel: 'Choose a business',
@@ -86,8 +86,8 @@ const COPY: Record<Lang, HeroCopy> = {
     ],
   },
   de: {
-    eyebrow: 'Für Spas, Salons und Studios',
-    sub: 'Zenno antwortet Ihren Gästen auf WhatsApp, per E-Mail und auf Ihrer Website, während Sie arbeiten, verkauft Gutscheine online rund um die Uhr und holt Stammgäste zurück: mit Erinnerungen, einfachem Umbuchen und Treuepunkten.',
+    eyebrow: 'KI-Rezeption und Buchungssoftware für Spas, Salons und Studios',
+    sub: 'Zenno beantwortet jede Gästenachricht rund um die Uhr, nur mit Ihren Preisen und Öffnungszeiten, und bucht direkt in echte freie Zeiten in Ihrem Kalender. Online-Buchungsseite, Gutscheine, Anzahlungen und No-Show-Gebühren sind eingebaut. Kein zusätzliches Personal am Empfang, kein zweites Tool.',
     primary: 'Kostenlos starten',
     secondary: 'So funktioniert es',
     scenesLabel: 'Betrieb wählen',
@@ -156,8 +156,8 @@ const COPY: Record<Lang, HeroCopy> = {
     ],
   },
   th: {
-    eyebrow: 'สำหรับสปา ร้านเสริมสวย และสตูดิโอ',
-    sub: 'Zenno ตอบลูกค้าทาง WhatsApp อีเมล และเว็บไซต์ระหว่างที่คุณทำงาน ขายบัตรของขวัญออนไลน์ได้ตลอดวัน และดึงลูกค้าประจำให้กลับมาด้วยการแจ้งเตือน การจองซ้ำที่ง่าย และแต้มสะสม',
+    eyebrow: 'พนักงานต้อนรับ AI และระบบจองคิว สำหรับสปา ร้านเสริมสวย และสตูดิโอ',
+    sub: 'Zenno ตอบทุกข้อความของลูกค้าตลอด 24 ชั่วโมง โดยใช้เฉพาะราคาและเวลาเปิดร้านของคุณ แล้วจองลงช่องว่างจริงในปฏิทิน มีหน้าจองออนไลน์ บัตรของขวัญ มัดจำ และค่าปรับไม่มาตามนัดในตัว ไม่ต้องจ้างคนเฝ้าหน้าเคาน์เตอร์เพิ่ม ไม่ต้องใช้อีกระบบ',
     primary: 'เริ่มใช้ฟรี',
     secondary: 'ดูวิธีทำงาน',
     scenesLabel: 'เลือกประเภทร้าน',

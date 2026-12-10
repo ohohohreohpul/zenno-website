@@ -13,16 +13,16 @@ export function organizationSchema() {
     url: SITE_URL,
     logo: `${SITE_URL}/logo/wordmark-black.png`,
     description:
-      'Booking software for studios that AI assistants can book directly, with no-show protection, VAT and DATEV export, and an AI receptionist.',
+      'An AI receptionist and booking software for spas, salons and studios: it answers guests 24/7 on WhatsApp, email and website chat and books them into the calendar, with online booking, gift cards, no-show protection and DATEV export.',
     areaServed: { '@type': 'Country', name: 'Germany' },
     knowsLanguage: ['de', 'en', 'th'],
   }
 }
 
 const WEBSITE_NAME: Record<Lang, string> = {
-  de: 'Zenno – Buchungssoftware für Studios',
-  en: 'Zenno – Booking software for studios',
-  th: 'Zenno – ระบบจองคิวออนไลน์สำหรับสตูดิโอ',
+  de: 'Zenno – KI-Rezeption und Buchungssoftware für Studios',
+  en: 'Zenno – AI receptionist and booking software for studios',
+  th: 'Zenno – พนักงานต้อนรับ AI และระบบจองคิวสำหรับสตูดิโอ',
 }
 
 /** One WebSite node per locale, tied to the organization. */
@@ -67,9 +67,9 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
 }
 
 export const BOOKING_APP_DESCRIPTION: Record<Lang, string> = {
-  de: 'Buchungssoftware für mehr Buchungen, Gutscheine und Stammgäste: Kassenkalender, Online-Buchungsseite, Gutscheine, Zahlungen, No-Show-Gebühren, Kassenbuch und DATEV-Export, mit einer KI-Rezeption für WhatsApp, E-Mail und Website. Vormals onbuuk.com.',
-  en: 'Booking software for more bookings, gift cards and regulars: a POS calendar, online booking page, vouchers, payments, no-show fees, cash book and DATEV export, with an AI receptionist for WhatsApp, email and your website. Previously onbuuk.com.',
-  th: 'ระบบจองคิวที่ช่วยให้คิวเต็มขึ้น ขายบัตรของขวัญได้มากขึ้น และลูกค้ากลับมาบ่อยขึ้น ปฏิทินหน้าร้าน หน้าจองออนไลน์ บัตรของขวัญ การชำระเงิน ค่าปรับไม่มาตามนัด สมุดเงินสด และไฟล์ส่งออก DATEV พร้อมพนักงานต้อนรับ AI สำหรับ WhatsApp อีเมล และเว็บไซต์ เดิมคือ onbuuk.com',
+  de: 'KI-Rezeption und Buchungssoftware: beantwortet Gäste rund um die Uhr auf WhatsApp, per E-Mail und im Website-Chat und bucht direkt in den Kalender. Dazu Kassenkalender, Online-Buchungsseite, Gutscheine, Zahlungen, No-Show-Gebühren, Kassenbuch und DATEV-Export. Vormals onbuuk.com.',
+  en: 'AI receptionist and booking software: answers guests 24/7 on WhatsApp, email and website chat and books them straight into the calendar. Plus a POS calendar, online booking page, vouchers, payments, no-show fees, cash book and DATEV export. Previously onbuuk.com.',
+  th: 'พนักงานต้อนรับ AI และระบบจองคิว ตอบลูกค้าตลอด 24 ชั่วโมงทาง WhatsApp อีเมล และแชทบนเว็บไซต์ แล้วจองลงปฏิทินให้ทันที พร้อมปฏิทินหน้าร้าน หน้าจองออนไลน์ บัตรของขวัญ การชำระเงิน ค่าปรับไม่มาตามนัด สมุดเงินสด และไฟล์ส่งออก DATEV เดิมคือ onbuuk.com',
 }
 
 /** The product: the homepage, feature pages and /booking describe this one. */

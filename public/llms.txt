@@ -1,6 +1,6 @@
 # Zenno
 
-> Zenno (previously onbuuk.com) is booking software for bookable businesses: spas, massage shops, beauty salons, yoga studios and wellness practices, starting in Germany. Booking software that books itself: a POS calendar, an online booking page, vouchers and payments, and an AI receptionist that answers guests on WhatsApp, by email and in the website chat, then books real free times. Since October 2026 booking and the AI receptionist are one app.
+> Zenno (previously onbuuk.com) is an AI receptionist with booking software built in, for appointment-based businesses: spas, massage shops, beauty salons, yoga studios and wellness practices, starting in Germany. The AI receptionist answers guests 24/7 on WhatsApp (the shop's own number), by email and in the website chat, using only the shop's prices and opening times, and books them into real free times in the calendar. Around it: a POS calendar, an online booking page, vouchers, deposits and no-show fees. One app, so a shop needs no separate booking tool and no extra front-desk staff.
 
 The website is available in German (primary), English and Thai. The app works in German, English and Thai.
 
@@ -24,7 +24,7 @@ The website is available in German (primary), English and Thai. The app works in
 
 ## Pages
 
-- [Startseite (Deutsch)](https://www.zennohq.com/): Die Buchungssoftware, die für Sie bucht
+- [Startseite (Deutsch)](https://www.zennohq.com/): KI-Rezeption und Buchungssoftware für Spas, Salons und Studios
 - [KI-Rezeption](https://www.zennohq.com/ai-receptionist/): KI-Rezeption für WhatsApp, E-Mail und Website
 - [Gutscheine](https://www.zennohq.com/vouchers/): Gutscheine verkaufen und per QR einlösen
 - [onbuuk ist jetzt Zenno](https://www.zennohq.com/booking/)
